@@ -1,0 +1,23 @@
+# IDE / Editor
+.vscode/
+.idea/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Datasets (evita subir arquivos grandes como creditcard.csv)
+*.csv
+*.parquet
+
+# OS / Environment
+.DS_Store
+Thumbs.db
+.env
